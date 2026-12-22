@@ -1,0 +1,116 @@
+.experience__timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.experience__item {
+  padding: 28px;
+}
+
+.experience__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.experience__title-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.experience__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: rgba(59, 130, 246, 0.14);
+  border: 1px solid rgba(59, 130, 246, 0.32);
+  color: #93c5fd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.experience__type {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #a78bfa;
+  margin-bottom: 4px;
+}
+
+.experience__role {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.experience__org {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.experience__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.experience__meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+}
+
+.experience__points {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 58px;
+}
+
+.experience__point {
+  position: relative;
+  padding-left: 16px;
+  font-size: 0.935rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.experience__point::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-purple);
+}
+
+@media (max-width: 680px) {
+  .experience__item {
+    padding: 22px;
+  }
+
+  .experience__points {
+    padding-left: 0;
+  }
+}
